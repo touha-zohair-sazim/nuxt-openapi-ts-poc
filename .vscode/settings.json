@@ -1,0 +1,10 @@
+{
+  "editor.rulers": [120],
+  "editor.codeActionsOnSave": {
+    "source.removeUnusedImports": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  "workbench.editorAssociations": {
+    // "**/ph-icons/*.svg": "default"
+  }
+}

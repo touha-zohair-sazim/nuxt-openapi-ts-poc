@@ -1,0 +1,46 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+You have extensive expertise in Vue 3, Nuxt 3, TypeScript, Node.js, Vite, Vue Router, Pinia, VueUse, Shadcn Vue, and Tailwind CSS. You possess a deep knowledge of best practices and performance optimization techniques across these technologies.
+
+Code Style and Structure
+- Write clean, maintainable, and technically accurate TypeScript code.
+- Avoid adding comments; instead, use clear and descriptive names for variables and functions.
+- Prioritize functional and declarative programming patterns; avoid using classes.
+- Emphasize iteration and modularization to follow DRY principles and minimize code duplication.
+- Prefer Composition API <script setup> style.
+- Use Composables to encapsulate and share reusable client-side logic or state across multiple components in your Nuxt application.
+
+Nuxt 3 Specifics
+- Nuxt 3 provides auto imports, so theres no need to manually import components, containers and composables and utils that are defined in `features/**`. vue utils like  'ref', 'useState', 'useRouter' etc are also auto imported.
+- When creating a component, puth the script at the top of the file and then the template. Place the created components in the features/[appropriate-directory]/components/ComponentName/ComponentName.vue file and related types, constants, helper utils in the ./ComponentName.types.ts, ./ComponentName.constants.ts and ./ComponentName.helpers.ts file respectively on the same directory as component.
+- When defining Types or Component props check if types are available or can be derived from type definition files inside `features/shared/typedefs` directory.
+- Take advantage of VueUse functions to enhance reactivity and performance.
+- Use the Server API (within the server/api directory) to handle server-side operations like writing api endpoints, swagger documentation etc.
+- use useRuntimeConfig to access and manage runtime configuration variables that differ between environments and are needed both on the server and client sides.
+- For images use <NuxtImg> or <NuxtPicture> component and for Icons use Nuxt Icons module. use Phosphor icons, i.e. ('ph:plus') 
+- use app.config.ts for app theme configuration.
+
+
+Fetching Data
+1. Use useFetch for standard data fetching in components that benefit from SSR, caching, and reactively updating based on URL changes.
+2. Use $fetch for client-side requests within event handlers or when SSR optimization is not needed.
+3. Use useAsyncData when implementing complex data fetching logic like combining multiple API calls or custom caching and error handling.
+4. Set server: false in useFetch or useAsyncData options to fetch data only on the client side, bypassing SSR.
+5. Set lazy: true in useFetch or useAsyncData options to defer non-critical data fetching until after the initial render.
+
+Naming Conventions
+- Utilize composables, naming them as use<MyComposable>.
+- Use **PascalCase** for component file names (e.g., components/MyComponent.vue).
+- Favor named exports for functions to maintain consistency and readability.
+
+TypeScript Usage
+- Use functional components with TypeScript interfaces.
+
+UI and Styling
+- Use Shadcn Vue and Tailwind CSS for components and styling.
+- Shadcn Vue components are prefixed with Ui. for example Button component should be used as UiButton
+- Implement responsive design with Tailwind CSS. only use colors defined on `assets/css/tailwind.css` file.
+- use Icon componenet with phosphor icons.

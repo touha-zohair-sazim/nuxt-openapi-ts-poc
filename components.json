@@ -1,0 +1,20 @@
+{
+  "$schema": "https://shadcn-vue.com/schema.json",
+  "style": "new-york",
+  "typescript": true,
+  "tailwind": {
+    "config": "",
+    "css": "assets/css/tailwind.css",
+    "baseColor": "neutral",
+    "cssVariables": true,
+    "prefix": ""
+  },
+  "aliases": {
+    "components": "~/features/shared/components",
+    "composables": "~/features/shared/composables",
+    "ui": "~/features/shared/components/ui",
+    "utils": "~/features/shared/utils/css",
+    "lib": "~/lib"
+  },
+  "iconLibrary": "lucide"
+}
